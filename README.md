@@ -20,9 +20,9 @@ On Windows:
 
 0. Download and install [Forge](https://github.com/Card-Forge/forge)
 1. Download the repository in .zip form
-2. Extract files on the /custom folder to %appdata%/Forge/custom
-3. Extract files on the /pics folder to %localappdata%/Forge/Cache/pics
-4. Enjoy!
+2. Extract the repository somewhere convenient
+3. Copy the contents of `custom` to `%appdata%\Forge\custom` and the contents of `pics` to `%localappdata%\Forge\Cache\pics`.
+4. Start Forge and enjoy!
 
 On other systems:
  TBA

@@ -9,7 +9,7 @@ Booster=10 Common, 3 Uncommon, 1 RareMythic, 1 BasicLand
 1 C The Next Conceivable Step Up From Battlefield Raptor
 2 C Squid
 3 R Card Draw Cruise
-4 C Lightning Bolt’s Downside
+4 C Lightning Bolt's Downside
 5 M Monkey
 6 C Hate Bear
 7 M Avatar of Comedy

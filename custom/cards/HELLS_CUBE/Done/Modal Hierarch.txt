@@ -1,0 +1,16 @@
+Name:Modal Hierarch
+ManaCost:G
+Types:Creature Human Bird
+PT:0/1
+T:Mode$ ChangesZone | ValidCard$ Card.Self | Origin$ Any | Destination$ Battlefield | Execute$ TrigCharm | TriggerDescription$ When CARDNAME enters the battlefield, choose one.
+SVar:TrigCharm:DB$ Charm | Choices$ DBFlying,DBVigilance,DBExalted
+SVar:DBFlying:DB$ PutCounter | Defined$ Self | CounterType$ FLYING | CounterNum$ 1
+SVar:DBVigilance:DB$ PutCounter | Defined$ Self | CounterType$ VIGILANCE | CounterNum$ 1
+SVar:DBExalted:DB$ PutCounter | Defined$ Self | CounterType$ EXALTED | CounterNum$ 1
+S:Mode$ Continuous | Affected$ Card.Self | AddAbility$ ABBlue | IsPresent$ Card.Self+counters_GE1_FLYING | Description$ CARDNAME has "{T}: Add {U}."
+S:Mode$ Continuous | Affected$ Card.Self | AddAbility$ ABGreen | IsPresent$ Card.Self+counters_GE1_VIGILANCE | Description$ CARDNAME has "{T}: Add {G}."
+S:Mode$ Continuous | Affected$ Card.Self | AddAbility$ ABWhite | IsPresent$ Card.Self+counters_GE1_EXALTED | Description$ CARDNAME has "{T}: Add {W}."
+SVar:ABBlue:AB$ Mana | Cost$ T | Produced$ U | SpellDescription$ {T}: Add {U}.
+SVar:ABGreen:AB$ Mana | Cost$ T | Produced$ G | SpellDescription$ {T}: Add {G}.
+SVar:ABWhite:AB$ Mana | Cost$ T | Produced$ W | SpellDescription$ {T}: Add {W}.
+Oracle:When Modal Hierarch enters the battlefield, choose one —\n• Put a flying counter on Modal Hierarch and it has "{T}: Add {U}."\n• Put a vigilance counter on Modal Hierarch and it has "{T}: Add {G}."\n• Put an exalted counter on Modal Hierarch and it has "{T}: Add {W}."

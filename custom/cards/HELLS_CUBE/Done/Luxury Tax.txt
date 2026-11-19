@@ -1,0 +1,6 @@
+Name:Luxury Tax
+ManaCost:1 W
+Types:Instant
+A:SP$ Counter | TargetType$ Spell | TgtPrompt$ Select target spell | ValidTgts$ Card | UnlessCost$ X | SpellDescription$ Counter target spell unless its controller pays {1} for each nonland permanent they control.
+SVar:X:Count$Valid Permanent.nonLand+TargetedPlayerCtrl
+Oracle:Counter target spell unless its controller pays {1} for each nonland permanent they control.

@@ -144,8 +144,12 @@ Booster=10 Common, 3 Uncommon, 1 RareMythic, 1 BasicLand
 136 C Very Angry Punk
 137 U Shardless Double Agent
 138 U Simic Cygnet
-139 R Pregnant Silver
+139 R Pregnant Sliver
 140 S Carmender
+141 C Modal Hierarch
+142 C White Ramp
+143 C Luxury Tax
+144 U White Phyrexian Arena
 230 L Plains
 231 L Plains
 232 L Plains
@@ -175,5 +179,6 @@ Booster=10 Common, 3 Uncommon, 1 RareMythic, 1 BasicLand
 10 w_1_1_soldier
 11 w_1_1_dog
 12 gw_2_2_horse_vigilance
+13 c_a_clue_sac
 
 [CreatureTypes]

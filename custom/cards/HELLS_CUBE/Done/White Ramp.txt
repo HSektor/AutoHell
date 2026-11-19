@@ -1,0 +1,7 @@
+Name:White Ramp
+ManaCost:1 W
+Types:Creature Wall
+PT:1/5
+K:Defender
+A:AB$ PumpAll | Cost$ T | ValidCards$ Vehicle.YouCtrl | KW$ Flying | SpellDescription$ Vehicles you control gain flying until end of turn.
+Oracle:Defender\n{T}: Vehicles you control gain flying until end of turn.

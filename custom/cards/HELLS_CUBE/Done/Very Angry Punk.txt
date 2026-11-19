@@ -6,5 +6,6 @@ K:Riot
 K:Riot
 K:Riot
 K:Riot
+K:Riot
 DeckHas:Ability$Counters
 Oracle:Riot, Riot, Riot, Riot (This creature enters with your choice of a +1/+1 counter or haste.)

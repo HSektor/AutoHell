@@ -1,0 +1,7 @@
+Name:White Phyrexian Arena
+ManaCost:1 W W
+Types:Enchantment
+T:Mode$ Phase | Phase$ Upkeep | ValidPlayer$ You | TriggerZones$ Battlefield | Execute$ TrigDraw | TriggerDescription$ At the beginning of your upkeep, draw a card, then each opponent investigates.
+SVar:TrigDraw:DB$ Draw | Defined$ You | NumCards$ 1 | SubAbility$ TrigInvestigate
+SVar:TrigInvestigate:DB$ Token | TokenScript$ c_a_clue_sac | TokenOwner$ Opponent
+Oracle:At the beginning of your upkeep, draw a card, then each opponent investigates.
