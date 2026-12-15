@@ -1,0 +1,6 @@
+Name:Revenge of Thrabens
+ManaCost:3 W
+Types:Enchantment
+T:Mode$ Attacks | ValidCard$ Creature | Attacked$ You | TriggerZones$ Battlefield | Execute$ TrigInvestigate | TriggerDescription$ Whenever a creature attacks you, investigate.
+SVar:TrigInvestigate:DB$ Investigate
+Oracle:Whenever a creature attacks you, investigate.

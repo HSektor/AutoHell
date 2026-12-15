@@ -1,0 +1,8 @@
+Name:MVP
+ManaCost:3 U
+Types:Creature Human Wizard
+PT:1/1
+S:Mode$ Continuous | Affected$ Card.Self | AddPower$ X | AddToughness$ X | Description$ CARDNAME gets +X/+X, where X is the greatest mana value among other creatures you control.
+A:AB$ MakeCard | Cost$ 2 U T | Name$ Scornful Egotist | TokenCard$ True | Zone$ Hand | SpellDescription$ Put a Scornful Egotist token into your hand. (You can Morph it.)
+SVar:X:Count$Valid Creature.YouCtrl+StrictlyOther$GreatestCardManaCost
+Oracle:MVP gets +X/+X, where X is the greatest mana value among other creatures you control.\n{2}{U}, {T}: Put a Scornful Egotist token into your hand. (You can Morph it.)

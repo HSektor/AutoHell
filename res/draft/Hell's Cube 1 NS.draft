@@ -1,0 +1,7 @@
+Name:Hell's Cube Draft non-singleton
+DeckFile:Hell's Cube
+Singleton:False
+
+Booster: 10 Common, 3 Uncommon, 1 RareMythic, 1 BasicLand
+NumPacks: 3
+NumPlayers: 4

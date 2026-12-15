@@ -1,0 +1,10 @@
+Name:Mathematical Hydra
+ManaCost:X G G
+Types:Creature Hydra Mathematician
+PT:*/*
+K:Trample
+K:etbCounter:blank:X
+S:Mode$ Continuous | CharacteristicDefining$ True | SetPower$ Y | SetToughness$ Y | Description$ CARDNAME gets +2/+2 for each counter on it.
+SVar:X:Count$xPaid
+SVar:Y:Count$CardCounters.ALL/Times.2
+Oracle:Trample\nMathematical Hydra enters the battlefield with X blank counters on it.\nMathematical Hydra gets +2/+2 for each counter on it.

@@ -1,0 +1,10 @@
+Name:Eidolon of Insurance Fraud
+ManaCost:2 R
+Types:Enchantment Creature Spirit
+PT:3/1
+K:Haste
+T:Mode$ ChangesZone | Origin$ Battlefield | Destination$ Graveyard | ValidCard$ Card.Self | Execute$ TrigTreasure | TriggerDescription$ When CARDNAME dies, create two Treasure tokens.
+SVar:TrigTreasure:DB$ Token | TokenScript$ c_a_treasure_sac | TokenAmount$ 2 | TokenOwner$ You
+A:AB$ Pump | Cost$ R | Defined$ Self | KW$ HIDDEN CARDNAME must be blocked if able. | AILogic$ Pump | SpellDescription$ CARDNAME must be blocked this turn if able.
+K:Escape:R ExileFromGrave<4/Card.Other/other>
+Oracle:Haste\nWhen Eidolon of Insurance Fraud dies, create two Treasure tokens.\n{R}: Eidolon of Insurance Fraud must be blocked this turn if able.\nEscape—{R}, Exile four other cards from your graveyard.

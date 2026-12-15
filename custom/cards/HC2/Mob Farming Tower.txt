@@ -1,0 +1,11 @@
+Name:Mob Farming Tower
+ManaCost:B R
+Types:Artifact
+T:Mode$ Phase | Phase$ Upkeep | ValidPlayer$ You | TriggerZones$ Battlefield | Execute$ TrigMill | TriggerDescription$ At the beginning of your upkeep, mill a card.
+SVar:TrigMill:DB$ Mill | Defined$ You | NumCards$ 1
+T:Mode$ Discarded | ValidCard$ Creature.YouCtrl,Legendary.YouCtrl | TriggerZones$ Battlefield | Execute$ TrigTreasure | TriggerDescription$ Whenever a creature card or a legendary card enters your graveyard from your hand or your library, create a tapped Treasure token.
+T:Mode$ Milled | ValidPlayer$ You | ValidCard$ Creature.YouOwn,Legendary.YouOwn | TriggerZones$ Battlefield | Execute$ TrigTreasure | Secondary$ True | TriggerDescription$ Whenever a creature card or a legendary card enters your graveyard from your hand or your library, create a tapped Treasure token.
+SVar:TrigTreasure:DB$ Token | TokenScript$ c_a_treasure_sac | TokenOwner$ You | TokenTapped$ True
+A:AB$ Draw | Cost$ T Sac<3/Treasure> | NumCards$ 2 | SubAbility$ DBDiscard | SpellDescription$ Sacrifice three Treasures, {T}: Draw two cards, then discard two cards.
+SVar:DBDiscard:DB$ Discard | Defined$ You | NumCards$ 2 | Mode$ TgtChoose
+Oracle:At the beginning of your upkeep, mill a card.\nWhenever a creature card or a legendary card enters your graveyard from your hand or your library, create a tapped Treasure token.\nSacrifice three Treasures, {T}: Draw two cards, then discard two cards.

@@ -1,0 +1,7 @@
+Name:Enlightening Axe
+ManaCost:U
+Types:Instant Arcane
+K:AlternateAdditionalCost:Discard<1/Card>:5
+A:SP$ Scry | ScryNum$ 5 | SubAbility$ DBDraw | SpellDescription$ Scry 5. Draw a card.
+SVar:DBDraw:DB$ Draw | NumCards$ 1
+Oracle:As an additional cost to cast this spell, discard a card or pay {5}.\nScry 5.\nDraw a card.

@@ -1,0 +1,9 @@
+Name:Pithing Beeble
+ManaCost:2 U
+Types:Artifact Creature Beeble
+PT:2/2
+K:ETBReplacement:Other:DBNameCard
+SVar:DBNameCard:DB$ NameCard | Defined$ You | SpellDescription$ As CARDNAME enters the battlefield, choose a card name.
+S:Mode$ CantBeActivated | ValidCard$ Card.NamedCard | ValidSA$ Activated.!ManaAbility | Description$ Activated abilities of sources with the chosen name can't be activated unless they're mana abilities.
+S:Mode$ CantBlockBy | ValidAttacker$ Card.Self | IsPresent$ Permanent.NamedCard+DefenderCtrl | PresentCompare$ GE1 | Description$ CARDNAME can't be blocked as long as defending player controls a permanent with the chosen name.
+Oracle:As Pithing Beeble enters the battlefield, choose a card name.\nActivated abilities of sources with the chosen name can't be activated unless they're mana abilities.\nPithing Beeble can't be blocked as long as defending player controls a permanent with the chosen name.

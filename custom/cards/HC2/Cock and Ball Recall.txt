@@ -1,0 +1,6 @@
+Name:Cock and Ball Recall
+ManaCost:U
+Types:Instant
+A:SP$ MakeCard | Name$ Golden Egg | TokenCard$ True | Amount$ 2 | Zone$ Hand | SubAbility$ DBMakeCockroach | SpellDescription$ Put two tokens that are copies of Golden Egg and a token that's a copy of Giant Cockroach into your hand.
+SVar:DBMakeCockroach:DB$ MakeCard | Name$ Giant Cockroach | TokenCard$ True | Zone$ Hand
+Oracle:Put two tokens that are copies of Golden Egg and a token that's a copy of Giant Cockroach into your hand.

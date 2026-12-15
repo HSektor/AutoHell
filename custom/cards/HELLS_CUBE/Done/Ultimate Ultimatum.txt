@@ -1,0 +1,7 @@
+Name:Ultimate Ultimatum
+ManaCost:5 B B
+Types:Sorcery
+A:SP$ MakeCard | Conjure$ True | AtRandom$ True | Spellbook$ Brilliant Ultimatum,Cruel Ultimatum,Eerie Ultimatum,Emergent Ultimatum,Genesis Ultimatum,Inspired Ultimatum,Ruinous Ultimatum,Titanic Ultimatum,Violent Ultimatum | Zone$ Hand | RememberMade$ True | SubAbility$ DBPlay | SpellDescription$ Cast a random "Ultimatum.", except Clarion Ultimatum.
+SVar:DBPlay:DB$ Play | Defined$ Remembered | ValidSA$ Spell | Controller$ You | WithoutManaCost$ True | SubAbility$ DBCleanup
+SVar:DBCleanup:DB$ Cleanup | ClearRemembered$ True
+Oracle:Cast a random "Ultimatum.", except Clarion Ultimatum.

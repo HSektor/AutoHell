@@ -1,0 +1,8 @@
+Name:Gold Digger
+ManaCost:2 R
+Types:Creature Human Digger
+PT:1/3
+T:Mode$ DamageDealtOnce | ValidSource$ Card.Self | TriggerZones$ Battlefield | Execute$ TrigGold | TriggerDescription$ Goldlink (Whenever this creature deals damage, you create that many Gold tokens. They are artifacts with "Sacrifice this artifact: Add one mana of any color.")
+SVar:TrigGold:DB$ Token | TokenAmount$ X | TokenScript$ c_a_gold_sac
+SVar:X:TriggerCount$DamageAmount
+Oracle:Goldlink (Whenever this creature deals damage, you create that many Gold tokens. They are artifacts with "Sacrifice this artifact: Add one mana of any color.")

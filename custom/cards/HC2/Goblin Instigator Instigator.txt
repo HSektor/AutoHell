@@ -1,0 +1,7 @@
+Name:Goblin Instigator Instigator
+ManaCost:R
+Types:Creature Goblin Rogue
+PT:1/1
+T:Mode$ ChangesZone | Origin$ Any | Destination$ Battlefield | ValidCard$ Card.Self | Execute$ TrigMake | TriggerZones$ Battlefield | TriggerDescription$ When CARDNAME enters, create a Goblin Instigator token card and put it into your hand.
+SVar:TrigMake:DB$ MakeCard | Name$ Goblin Instigator | TokenCard$ True | Zone$ Hand
+Oracle:When Goblin Instigator Instigator enters the battlefield, create a Goblin Instigator token card and put it into your hand.

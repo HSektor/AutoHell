@@ -1,0 +1,13 @@
+Name:T'was I Who Fucked the Dragon
+ManaCost:1 W
+Types:Instant
+
+A:SP$ Charm | CharmNum$ 2 | Choices$ DBPlow,DBTake | CharmDescription$ Choose one —
+
+SVar:DBPlow:DB$ Tap | ValidTgts$ Creature | TgtPrompt$ Choose target creature | SubAbility$ DBDraw | SpellDescription$ Plow that dragon ass like a New England corn Farmer — Tap target creature, then draw a card.
+SVar:DBDraw:DB$ Draw | NumCards$ 1 | Defined$ You
+
+SVar:DBTake:DB$ Draw | NumCards$ 1 | Defined$ You | SubAbility$ DBGain | SpellDescription$ Take a massive dragon dick like a champ — Draw a card and gain 3 life.
+SVar:DBGain:DB$ GainLife | LifeAmount$ 3 | Defined$ You
+
+Oracle:Choose one —\n• Plow that dragon ass like a New England corn Farmer — Tap target creature, then draw a card.\n• Take a massive dragon dick like a champ — Draw a card and gain 3 life.

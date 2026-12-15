@@ -1,0 +1,17 @@
+Name:Apes
+ManaCost:X X G G
+Types:Sorcery
+A:SP$ Token | TokenAmount$ X | TokenScript$ g_3_3_ape | TokenOwner$ You | SpellDescription$ Create X 3/3 green Ape creature tokens.
+SVar:X:Count$xPaid
+AlternateMode:Split
+Oracle:Create X 3/3 green Ape creature tokens.
+
+ALTERNATE
+
+Name:Get Her Strong
+ManaCost:2 W
+Types:Sorcery
+K:Aftermath
+A:SP$ PutCounter | ValidTgts$ Creature | TgtPrompt$ Select target creature | CounterType$ P1P1 | CounterNum$ X | SpellDescription$ Put X +1/+1 counters on target creature, where X is the number of creatures you control.
+SVar:X:Count$Valid Creature.YouCtrl
+Oracle:Aftermath (Cast this spell only from your graveyard. Then exile it.)\nPut X +1/+1 counters on target creature, where X is the number of creatures you control.

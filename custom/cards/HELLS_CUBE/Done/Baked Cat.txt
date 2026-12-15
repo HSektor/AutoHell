@@ -1,0 +1,12 @@
+Name:Baked Cat
+ManaCost:4 B
+Types:Creature Cat
+PT:3/1
+T:Mode$ ChangesZone | Origin$ Any | Destination$ Battlefield | ValidCard$ Card.Self | TriggerZones$ Battlefield | Execute$ TrigWeed | TriggerDescription$ When CARDNAME enters the battlefield, create a Weed token.
+SVar:TrigWeed:DB$ Token | TokenScript$ c_a_weed_sac | TokenOwner$ You
+T:Mode$ FlippedCoin | ValidPlayer$ You | ValidResult$ Lose | TriggerZones$ Battlefield | Execute$ TrigLoss | TriggerDescription$ Whenever you lose a coin flip or roll a 1 on a die, target opponent loses 3 life.
+T:Mode$ RolledDie | ValidPlayer$ You | ValidResult$ 1 | TriggerZones$ Battlefield | Execute$ TrigLoss | Secondary$ True | TriggerDescription$ Whenever you lose a coin flip or roll a 1 on a die, target opponent loses 3 life.
+SVar:TrigLoss:DB$ LoseLife | ValidTgts$ Opponent | LifeAmount$ 3
+T:Mode$ Sacrificed | ValidPlayer$ You | ValidCard$ Artifact.Weed | TriggerZones$ Graveyard | Execute$ TrigReturn | TriggerDescription$ Whenever you sacrifice a Weed, you may return CARDNAME from your graveyard to the battlefield.
+SVar:TrigReturn:DB$ ChangeZone | Defined$ Self | Origin$ Graveyard | Destination$ Battlefield | Optional$ True
+Oracle:When Baked Cat enters the battlefield, create a Weed token.\nWhenever you lose a coin flip or roll a 1 on a die, target opponent loses 3 life.\nWhenever you sacrifice a Weed, you may return Baked Cat from your graveyard to the battlefield

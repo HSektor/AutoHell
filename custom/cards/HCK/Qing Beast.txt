@@ -1,0 +1,6 @@
+Name:Qing Beast
+ManaCost:2 G G
+Types:Creature Beast
+PT:4/4
+S:Mode$ CantBlock | ValidCard$ Card.Self | Description$ CARDNAME can't block.
+Oracle:Qing Beast can't block.

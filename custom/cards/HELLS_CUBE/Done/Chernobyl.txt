@@ -1,0 +1,11 @@
+Name:Chernobyl
+ManaCost:no cost
+Types:Land
+R:Event$ Moved | ValidCard$ Card.Self | Destination$ Battlefield | ReplacementResult$ Updated | ReplaceWith$ ETBTapped | Description$ CARDNAME enters the battlefield tapped.
+SVar:ETBTapped:DB$ Tap | Defined$ Self | ETB$ True
+A:AB$ Mana | Cost$ T | Produced$ Combo G U | SpellDescription$ Add {G} or {U}.
+A:AB$ Effect | Cost$ G U T | StaticAbilities$ ChernobylStatic | Duration$ UntilEndOfTurn | SpellDescription$ Until end of turn, creatures you control enter the battlefield with an additional +1/+1 counter on them and as Mutants in addition to their other types.
+SVar:ChernobylStatic:Mode$ Continuous | Affected$ Creature.YouCtrl | AddTrigger$ ChernobylETB | AddType$ Mutant
+SVar:ChernobylETB:Mode$ ChangesZone | Origin$ Any | Destination$ Battlefield | ValidCard$ Card.Self | TriggerZones$ Battlefield | Execute$ ChernobylCounter | TriggerDescription$ This creature enters the battlefield with an additional +1/+1 counter.
+SVar:ChernobylCounter:DB$ PutCounter | Defined$ TriggeredCardLKICopy | CounterType$ P1P1 | CounterNum$ 1
+Oracle:Chernobyl enters the battlefield tapped.\n{T}: Add {G} or {U}.\n{G}{U}, {T}: Until end of turn, creatures you control enter the battlefield with an additional +1/+1 counter on them and as Mutants in addition to their other types.

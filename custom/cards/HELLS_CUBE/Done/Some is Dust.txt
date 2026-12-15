@@ -1,0 +1,5 @@
+Name:Some is Dust
+ManaCost:2
+Types:Kindred Sorcery Eldrazi
+A:SP$ Sacrifice | SacValid$ Permanent.nonColorless | Defined$ Player | SpellDescription$ Each player sacrifices a colored permanent.
+Oracle:Each player sacrifices a colored permanent.

@@ -22,7 +22,8 @@ On Windows:
 1. Download the repository in .zip form
 2. Extract the repository somewhere convenient
 3. Copy the contents of `custom` to `%appdata%\Forge\custom` and the contents of `pics` to `%localappdata%\Forge\Cache\pics`.
-4. Start Forge and enjoy!
+4. Extract the repository's `res` folder into the `res` folder in your Forge installation directory, merging it with the existing folders. This installs the cube files into `res/cube` and the draft files into `res/draft`. If either subfolder does not exist, create it. Draft files without `NS` are for singleton mode; files with `NS` are for multiples mode.
+5. Start Forge and enjoy!
 
 On other systems:
  TBA

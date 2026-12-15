@@ -1,0 +1,17 @@
+Name:Your Mom
+ManaCost:2 W
+Types:Creature Human Mother
+PT:0/2
+AlternateMode:Adventure
+A:AB$ Protection | Cost$ W T | ValidTgts$ Creature.YouCtrl+Other | TgtPrompt$ Choose another target creature you control | Gains$ Choice | Choices$ AnyColor | SpellDescription$ Another target creature you control gains protection from the color of your choice until end of turn.
+Oracle:W, T: Another target creature you control gains protection from the color of your choice until end of turn.
+
+ALTERNATE
+Name:Colossal Plow
+ManaCost:6 W W
+Types:Sorcery Adventure
+S:Mode$ ReduceCost | ValidCard$ Card.Self | Type$ Spell | Amount$ X | EffectZone$ All | Description$ This spell costs {X} less to cast, where X is the greatest power among creatures you control. 
+SVar:X:Count$Valid Creature.YouCtrl$GreatestCardPower
+A:SP$ Mana | Produced$ W W W | SubAbility$ DBGainLife | SpellDescription$ Add {W}{W}{W}. You gain 3 life.
+SVar:DBGainLife:DB$ GainLife | LifeAmount$ 3
+Oracle:This spell costs {X} less to cast, where X is the greatest power among creatures you control.\nAdd {W}{W}{W}. You gain 3 life.

@@ -1,0 +1,7 @@
+Name:Abzan Counters
+ManaCost:WU UB GU
+Types:Instant
+A:SP$ Counter | TargetType$ Spell | TgtPrompt$ Select target spell | ValidTgts$ Card | SubAbility$ DBProliferate | SpellDescription$ Counter target spell, then proliferate.
+SVar:DBProliferate:DB$ Proliferate
+DeckHas:Ability$Proliferate
+Oracle:Counter target spell, then proliferate.

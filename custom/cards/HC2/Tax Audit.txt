@@ -1,0 +1,9 @@
+Name:Tax Audit
+ManaCost:1 W
+Types:Instant
+
+A:SP$ Tap | ValidTgts$ Creature | TgtPrompt$ Choose target creature | SubAbility$ DBAddendum
+SVar:DBAddendum:DB$ ChangeZone | Origin$ Battlefield | Destination$ Exile | Defined$ ParentTarget | ConditionPlayerTurn$ True | ConditionPhases$ Main1,Main2 | ConditionDefined$ Self | ConditionPresent$ Card.wasCast | SubAbility$ DBNormal | StackDescription$ SpellDescription
+SVar:DBNormal:DB$ ChangeZone | Origin$ Battlefield | Destination$ Exile | Defined$ ParentTarget | UnlessCost$ 1 | UnlessPayer$ TargetedController
+
+Oracle:Tap target creature. Exile it unless its controller pays {1}.\nAddendum — If you cast this spell during your main phase, exile that creature instead.

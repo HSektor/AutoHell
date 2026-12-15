@@ -1,0 +1,8 @@
+Name:Average Creature in 2022
+ManaCost:B
+Types:Creature Skeleton
+PT:2/1
+S:Mode$ CantBlock | ValidCard$ Card.Self | Description$ CARDNAME can't block.
+S:Mode$ Continuous | Affected$ Card.Self | AffectedZone$ Graveyard | EffectZone$ Graveyard | MayPlay$ True | CheckSVar$ X | SVarCompare$ GE7 | Description$ You may cast CARDNAME from your graveyard as long as there are seven or more cards in your graveyard.
+SVar:X:Count$ValidGraveyard Card.YouOwn
+Oracle:Average Creature in 2022 can't block.\nYou may cast Average Creature in 2022 from your graveyard as long as seven or more cards are in your graveyard.

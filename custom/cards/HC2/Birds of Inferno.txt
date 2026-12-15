@@ -1,0 +1,9 @@
+Name:Birds of Inferno
+ManaCost:R
+Types:Creature Bird
+PT:0/1
+K:Flying
+T:Mode$ Attacks | ValidCard$ Card.Self | TriggerZones$ Battlefield | Execute$ TrigMana | TriggerDescription$ Whenever CARDNAME attacks, add {R}. Until end of turn, this mana does not empty from your mana pool as steps and phases end.
+SVar:TrigMana:DB$ Mana | Produced$ R | PersistentMana$ True
+SVar:HasAttackEffect:TRUE
+Oracle:Flying\nWhenever Birds of Inferno attacks, add {R}. Until end of turn, this mana does not empty from your mana pool as steps and phases end.

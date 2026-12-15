@@ -1,0 +1,5 @@
+Name:Sex
+ManaCost:U U
+Types:Instant
+A:SP$ Tap | ValidTgts$ Creature | TargetMin$ 6 | TargetMax$ 6 | TgtPrompt$ Select six target creatures | SpellDescription$ Tap six target creatures.
+Oracle:Tap six target creatures.

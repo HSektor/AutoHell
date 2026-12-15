@@ -1,0 +1,7 @@
+Name:Cantrip
+ManaCost:U
+Types:Instant
+A:SP$ Tap | ValidTgts$ Creature | SubAbility$ DBRemoveFromCombat | SpellDescription$ Tap target creature. Remove it from combat. Draw a card.
+SVar:DBRemoveFromCombat:DB$ RemoveFromCombat | Defined$ Targeted | SubAbility$ DBDraw
+SVar:DBDraw:DB$ Draw | Defined$ You | NumCards$ 1
+Oracle:Tap target creature. Remove it from combat. Draw a card.

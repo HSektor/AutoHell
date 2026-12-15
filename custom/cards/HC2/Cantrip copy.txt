@@ -1,0 +1,4 @@
+Name:Clockwork
+ManaCost:1G G 1W W
+Types:Creature Wolf
+PT:6/6

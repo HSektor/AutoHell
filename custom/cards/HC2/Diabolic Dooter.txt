@@ -1,0 +1,8 @@
+Name:Diabolic Dooter
+ManaCost:1 B
+Types:Creature Skeleton Bard
+PT:1/2
+T:Mode$ Attacks | ValidCard$ Card.Self | TriggerZones$ Battlefield | Execute$ TrigMill | OptionalDecider$ You | TriggerDescription$ Whenever CARDNAME attacks, you may have each player mill two cards.
+SVar:TrigMill:DB$ Mill | Defined$ Player | NumCards$ 2
+A:AB$ ChangeZone | PrecostDesc$ Misread — | Cost$ 2 B B Discard<1/CARDNAME> | ActivationZone$ Hand | Origin$ Library | Destination$ Hand | ChangeType$ Card | ChangeNum$ 1 | Mandatory$ True | StackDescription$ SpellDescription | SpellDescription$ Search your library for a card and put that card into your hand. Then shuffle.
+Oracle:Whenever Diabolic Dooter attacks, you may have each player mill two cards.\nMisread — {2}{B}{B}, Discard Diabolic Dooter: Search your library for card and put that card into your hand. Then shuffle.

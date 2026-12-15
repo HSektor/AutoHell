@@ -1,0 +1,5 @@
+Name:Ancient Cypress
+ManaCost:6 G G
+Types:Creature Plant
+PT:7/7
+Oracle:

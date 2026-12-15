@@ -1,0 +1,8 @@
+Name:dRafter Demon's Used Car Lot
+ManaCost:no cost
+Types:Land
+K:Cycling:3
+R:Event$ Moved | ValidCard$ Card.Self | Destination$ Battlefield | ReplacementResult$ Updated | ReplaceWith$ ETBTapped | Description$ CARDNAME enters tapped.
+SVar:ETBTapped:DB$ Tap | Defined$ Self | ETB$ True
+A:AB$ Mana | Cost$ T | Produced$ Combo G W U | SpellDescription$ Add {G}, {W}, or {U}.
+Oracle:dRafter Demon’s Used Car Lot enters tapped.\n{T}: Add {G}, {W}, or {U}.\nCycling {3} ({3}, Discard this card: Draw a card.)

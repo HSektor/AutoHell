@@ -1,0 +1,7 @@
+Name:Bog
+ManaCost:no cost
+Types:Land Swamp
+R:Event$ Moved | ValidCard$ Card.Self | Destination$ Battlefield | ReplacementResult$ Updated | ReplaceWith$ ETBTapped | Description$ Bog enters the battlefield tapped.
+SVar:ETBTapped:DB$ Tap | Defined$ Self | ETB$ True
+A:AB$ Fog | PrecostDesc$ Misread — | Cost$ G Discard<1/CARDNAME> | ActivationZone$ Hand | SpellDescription$ Prevent all combat damage that would be dealt this turn.
+Oracle:Bog enters the battlefield tapped.\nMisread — {G}, Discard Bog: Prevent all combat damage that would be dealt this turn.

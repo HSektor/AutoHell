@@ -1,0 +1,12 @@
+Name:The Simic at it Again
+ManaCost:2 GU GU
+Types:Creature Human Crab Shark Octopus Ooze
+PT:0/1
+K:Evolve
+K:Dethrone
+K:Sunburst
+K:Amplify:1
+K:Bloodthirst:1
+K:Graft:1
+K:Fabricate:1
+Oracle:Evolve\nDethrone\nSunburst\nAmplify 1\nBloodthirst 1\nGraft 1\nFabricate 1

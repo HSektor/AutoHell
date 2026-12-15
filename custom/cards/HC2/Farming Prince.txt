@@ -1,0 +1,12 @@
+Name:Farming Prince
+ManaCost:1 GW
+Types:Creature Human Noble
+PT:1/1
+T:Mode$ ChangesZone | Origin$ Any | Destination$ Battlefield | ValidCard$ Card.Self | Execute$ TrigCharm | TriggerDescription$ When CARDNAME enters the battlefield, choose one —
+SVar:TrigCharm:DB$ Charm | Choices$ DBMill,DBCounter,DBLand
+SVar:DBMill:DB$ Mill | Defined$ You | NumCards$ 3 | SpellDescription$ Mill three cards.
+SVar:DBCounter:DB$ PutCounter | Defined$ Self | CounterType$ P1P1 | CounterNum$ 1 | SpellDescription$ Put a +1/+1 counter on CARDNAME.
+SVar:DBLand:DB$ GenericChoice | Choices$ DBForest,DBPlains | SpellDescription$ Add a token copy of a Forest or a Plains to your hand.
+SVar:DBForest:DB$ MakeCard | Name$ Forest | TokenCard$ True | Zone$ Hand | SpellDescription$ Forest
+SVar:DBPlains:DB$ MakeCard | Name$ Plains | TokenCard$ True | Zone$ Hand | SpellDescription$ Plains
+Oracle:When Farming Prince enters the battlefield, choose one —\n• Mill three cards.\n• Put a +1/+1 counter on Farming Prince.\n• Add a token copy of a Forest or a Plains to your hand.

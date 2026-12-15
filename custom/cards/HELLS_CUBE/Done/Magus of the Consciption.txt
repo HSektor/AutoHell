@@ -1,0 +1,7 @@
+Name:Magus of the Consciption
+ManaCost:8
+Types:Creature Eldrazi Wizard
+PT:10/10
+K:Mutate:8
+K:Trample
+K:Annihilator:2

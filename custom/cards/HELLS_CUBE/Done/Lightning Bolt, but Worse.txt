@@ -1,0 +1,6 @@
+Name:Lightning Bolt, but Worse
+ManaCost:R
+Types:Sorcery
+A:SP$ DealDamage | ValidTgts$ Any | NumDmg$ 3 | SubAbility$ DBPain | SpellDescription$ Lightning Bolt, but Worse deals 3 damage to any target. You take 2 damage.
+SVar:DBPain:DB$ DealDamage | Defined$ You | NumDmg$ 2
+Oracle:Lightning Bolt, but Worse deals 3 damage to any target. You take 2 damage.

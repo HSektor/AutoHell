@@ -1,0 +1,11 @@
+Name:Hell Scoob
+ManaCost:2 B B
+Types:Legendary Creature Demon Dog
+PT:4/3
+T:Mode$ Attacks | ValidCard$ Card.Self | TriggerZones$ Battlefield | Execute$ TrigInvestigate | TriggerDescription$ Whenever CARDNAME attacks, investigate.
+SVar:TrigInvestigate:DB$ Investigate
+T:Mode$ Drawn | ValidPlayer$ You | Phase$ Untap,Upkeep,Main1,BeginCombat,Declare Attackers,Declare Blockers,First Strike Damage,Combat Damage,EndCombat,Main2,End of Turn,Cleanup | TriggerZones$ Battlefield | Execute$ TrigFood | TriggerDescription$ Whenever you draw a card during a time other than your draw step, create a Food token.
+T:Mode$ Drawn | ValidPlayer$ You | Phase$ Draw | NotPlayerTurn$ True | TriggerZones$ Battlefield | Execute$ TrigFood | TriggerDescription$ Whenever you draw a card during a time other than your draw step, create a Food token.
+SVar:TrigFood:DB$ Token | TokenScript$ c_a_food_sac | TokenOwner$ You
+A:AB$ Pump | Cost$ 2 Sac<1/Food> | NumAtt$ +2 | NumDef$ +2 | KW$ Trample | SpellDescription$ {2}, Sacrifice a Food: CARDNAME gets +2/+2 and gains trample until end of turn.
+Oracle:Whenever Hell Scoob attacks, investigate.\\nWhenever you draw a card during a time other than your draw step, create a Food token.\\n{2}, Sacrifice a Food: Hell Scoob gets +2/+2 and gains trample until end of turn.

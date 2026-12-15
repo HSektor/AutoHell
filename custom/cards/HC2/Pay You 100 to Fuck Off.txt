@@ -1,0 +1,7 @@
+Name:Pay You $100 to Fuck Off
+ManaCost:W
+Types:Instant
+A:SP$ ChangeZone | ValidTgts$ Creature.OppCtrl | Origin$ Battlefield | Destination$ Exile | RememberLKI$ True | SubAbility$ DBToken | SpellDescription$ Exile target creature an opponent controls. Its controller creates a number of Treasure tokens equal to half that creature's power, rounded down.
+SVar:DBToken:DB$ Token | TokenScript$ c_a_treasure_sac | TokenAmount$ X | TokenOwner$ TargetedController
+SVar:X:RememberedLKI$CardPower/HalfDown
+Oracle:Exile target creature an opponent controls. Its controller creates a number of Treasure tokens equal to half that creature's power, rounded down.

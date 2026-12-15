@@ -1,0 +1,13 @@
+Name:Upper Class
+ManaCost:1 WB
+Types:Enchantment Class
+K:Extort
+K:Class:2:2 WB WB:AddTrigger$ TriggerLife
+SVar:TriggerLife:Mode$ LifeGained | ValidPlayer$ You | TriggerZones$ Battlefield | FirstTime$ True | PlayerTurn$ True | Execute$ TrigTreasure | Secondary$ True | TriggerDescription$ The first time you gain life each turn create a Treasure token.
+SVar:TrigTreasure:DB$ Token | TokenScript$ c_a_treasure_sac | TokenOwner$ You
+K:Class:3:3 WB WB WB:AddTrigger$ TriggerEndStep
+SVar:TriggerEndStep:Mode$ Phase | Phase$ End of Turn | ValidPlayer$ You | TriggerZones$ Battlefield | Execute$ TrigTreasureForTreasure | Secondary$ True | TriggerDescription$ At the beginning of your end step, create a Treasure for each Treasure you control.
+SVar:TrigTreasureForTreasure:DB$ Token | TokenAmount$ X | TokenScript$ c_a_treasure_sac | TokenOwner$ You
+SVar:X:Count$Valid Treasure.YouCtrl
+DeckHas:Ability$LifeGain|Token & Type$Treasure
+Oracle:(Gain the next level as a sorcery to add its ability.)\nExtort\n{2}{W/B}{W/B}: Level 2\nThe first time you gain life each turn create a Treasure token.\n{3}{W/B}{W/B}{W/B}: Level 3\nAt the beginning of your end step, create a Treasure for each Treasure you control.

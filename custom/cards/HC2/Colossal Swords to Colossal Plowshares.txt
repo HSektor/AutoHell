@@ -1,0 +1,8 @@
+Name:Colossal Swords to Colossal Plowshares
+ManaCost:3 W
+Types:Instant
+A:SP$ ChangeZone | ValidTgts$ Creature | Origin$ Battlefield | Destination$ Exile | RememberLKI$ True | SubAbility$ DBMana | SpellDescription$ Exile target creature. If that creature's power is 6 or greater, add {W}{W}{W} and you gain 3 life. Until end of turn, you don't lose this mana as steps and phases end.
+SVar:DBMana:DB$ Mana | Produced$ W W W | PersistentMana$ True | ConditionCheckSVar$ X | ConditionSVarCompare$ GE6 | SubAbility$ DBGainLife
+SVar:DBGainLife:DB$ GainLife | Defined$ You | LifeAmount$ 3
+SVar:X:Targeted$CardPower
+Oracle:Exile target creature. If that creature's power is 6 or greater, add {W}{W}{W} and you gain 3 life. Until end of turn, you don't lose this mana as steps and phases end.

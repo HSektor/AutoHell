@@ -1,0 +1,5 @@
+Name:Memnite Exhibition
+ManaCost:1 W
+Types:Instant
+A:SP$ MakeCard | Name$ Memnite | TokenCard$ True | Amount$ 2 | Zone$ Hand | SpellDescription$ Create two Memnite token cards and put them into your hand.
+Oracle:Create two Memnite token cards and put them into your hand.

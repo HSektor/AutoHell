@@ -1,0 +1,9 @@
+Name:Nimble Amongoose
+ManaCost:G
+Types:Creature Imp Oyster
+PT:1/1
+K:Shroud
+T:Mode$ ChangesZone | Origin$ Any | Destination$ Battlefield | ValidCard$ Card.Self | CheckSVar$ Morbid | Execute$ TrigCounter | TriggerDescription$ Morbid — When CARDNAME enters, if a creature died this turn, put two +1/+1 counters on CARDNAME.
+SVar:TrigCounter:DB$ PutCounter | Defined$ Self | CounterType$ P1P1 | CounterNum$ 2
+SVar:Morbid:Count$Morbid.1.0
+Oracle:Shroud\nMorbid — When Nimble Amongoose enters the battlefield, if a creature died this turn, put two +1/+1 counters on Nimble Amongoose.

@@ -1,0 +1,10 @@
+Name:One-Fifth of Emrakul
+ManaCost:3
+Types:Creature Eldrazi
+PT:3/3
+A:AB$ Pump | Cost$ 1 | Defined$ Self | KW$ Flying | Duration$ UntilEndOfTurn | SpellDescription$ One-Fifth of Emrakul gains flying until end of turn.
+A:AB$ Pump | Cost$ 3 | Defined$ Self | KW$ Protection:Spell.nonColorless:colored spells | Duration$ UntilEndOfTurn | SpellDescription$ One-Fifth of Emrakul gains protection from colored spells until end of turn.
+A:AB$ Pump | Cost$ 5 | Defined$ Self | KW$ Annihilator:1 | Duration$ UntilEndOfTurn | SpellDescription$ One-Fifth of Emrakul gains annihilator 1 until end of turn.
+T:Mode$ SpellCast | ValidCard$ Card.Self | ValidActivatingPlayer$ You | TriggerZones$ Stack | Execute$ TrigUntap | TriggerDescription$ When you cast CARDNAME, untap target land you control.
+SVar:TrigUntap:DB$ Untap | ValidTgts$ Land.YouCtrl | TgtPrompt$ Select target land you control
+Oracle:{1}: One-Fifth of Emrakul gains flying until end of turn.\n{3}: One-Fifth of Emrakul gains protection from colored spells until end of turn.\n{5}: One-Fifth of Emrakul gains annihilator 1 until end of turn.\nWhen you cast One-Fifth of Emrakul, untap target land you control.

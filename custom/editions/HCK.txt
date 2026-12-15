@@ -1,0 +1,19 @@
+[metadata]
+Code=HCK
+Name=Heckscube
+Date=2025-06-23
+Type=Custom
+Booster=10 Common, 3 Uncommon, 1 RareMythic, 1 BasicLand
+
+[cards]
+
+38 C Regular Lions
+71 C Ping
+123 C Scathe Zombies (HC)
+139 C Boulderfist Ogre
+176 C Ancient Cypress
+199 M Qing Beast
+
+[tokens]
+
+[CreatureTypes]

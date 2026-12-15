@@ -1,0 +1,9 @@
+Name:Inspectre
+ManaCost:2 W
+Types:Creature Spirit Detective
+PT:2/2
+K:Flying
+T:Mode$ ChangesZone | Origin$ Any | Destination$ Battlefield | ValidCard$ Card.Self | TriggerZones$ Battlefield | Execute$ TrigClue | TriggerDescription$ When CARDNAME enters the battlefield or dies, investigate.
+T:Mode$ ChangesZone | Origin$ Battlefield | Destination$ Graveyard | ValidCard$ Card.Self | TriggerZones$ Battlefield | Execute$ TrigClue | Secondary$ True | TriggerDescription$ When CARDNAME enters the battlefield or dies, investigate.
+SVar:TrigClue:DB$ Token | TokenScript$ c_a_clue_sac | TokenAmount$ 1 | TokenOwner$ You
+Oracle:Flying\nWhen Inspectre enters the battlefield or dies, investigate.

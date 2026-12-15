@@ -1,0 +1,4 @@
+Name:Canyon Minotaur (HC)
+ManaCost:1 R
+Types:Creature Minotaur Warrior
+PT:3/3

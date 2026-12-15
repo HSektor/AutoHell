@@ -1,0 +1,19 @@
+Name:Cathartic Reunion But It's Dumb
+ManaCost:1 R
+Types:Sorcery
+A:SP$ Discard | Defined$ You | NumCards$ 1 | Mode$ TgtChoose | RememberDiscarded$ True | SubAbility$ CheckDiscard1 | SpellDescription$ Discard a card. If you do, draw a card. If you do, discard a card. If you do, draw a card. If you do, draw another card.
+SVar:CheckDiscard1:DB$ Branch | BranchConditionSVar$ X | BranchConditionSVarCompare$ GE1 | TrueSubAbility$ ClearForDraw1 | FalseSubAbility$ CleanStop
+SVar:ClearForDraw1:DB$ Cleanup | ClearRemembered$ True | SubAbility$ DBDraw1
+SVar:DBDraw1:DB$ Draw | Defined$ You | NumCards$ 1 | RememberDrawn$ True | SubAbility$ CheckDraw1
+SVar:CheckDraw1:DB$ Branch | BranchConditionSVar$ X | BranchConditionSVarCompare$ GE1 | TrueSubAbility$ ClearForDiscard2 | FalseSubAbility$ CleanStop
+SVar:ClearForDiscard2:DB$ Cleanup | ClearRemembered$ True | SubAbility$ DBDiscard2
+SVar:DBDiscard2:DB$ Discard | Defined$ You | NumCards$ 1 | Mode$ TgtChoose | RememberDiscarded$ True | SubAbility$ CheckDiscard2
+SVar:CheckDiscard2:DB$ Branch | BranchConditionSVar$ X | BranchConditionSVarCompare$ GE1 | TrueSubAbility$ ClearForDraw2 | FalseSubAbility$ CleanStop
+SVar:ClearForDraw2:DB$ Cleanup | ClearRemembered$ True | SubAbility$ DBDraw2
+SVar:DBDraw2:DB$ Draw | Defined$ You | NumCards$ 1 | RememberDrawn$ True | SubAbility$ CheckDraw2
+SVar:CheckDraw2:DB$ Branch | BranchConditionSVar$ X | BranchConditionSVarCompare$ GE1 | TrueSubAbility$ ClearForDraw3 | FalseSubAbility$ CleanStop
+SVar:ClearForDraw3:DB$ Cleanup | ClearRemembered$ True | SubAbility$ DBDraw3
+SVar:DBDraw3:DB$ Draw | Defined$ You | NumCards$ 1
+SVar:CleanStop:DB$ Cleanup | ClearRemembered$ True
+SVar:X:Remembered$Amount
+Oracle:Discard a card. If you do, draw a card. If you do, discard a card. If you do, draw a card. If you do, draw another card.

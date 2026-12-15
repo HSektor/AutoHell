@@ -1,0 +1,5 @@
+Name:Bouderfist Ogre
+ManaCost:6 R
+Types:Creature Ogre
+PT:6/7
+Oracle:

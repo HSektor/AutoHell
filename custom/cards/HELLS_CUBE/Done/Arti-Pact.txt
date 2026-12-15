@@ -1,0 +1,8 @@
+Name:Arti-Pact
+ManaCost:0
+Types:Artifact
+A:AB$ Mana | Cost$ T | Produced$ Any | Amount$ 1 | SpellDescription$ Add one mana of any color.
+T:Mode$ ChangesZone | ValidCard$ Card.Self | Origin$ Any | Destination$ Battlefield | TriggerZones$ Battlefield | Execute$ DBDelTrig | TriggerDescription$ When CARDNAME enters the battlefield, at the beginning of your next upkeep, pay {3}. If you don't, you lose the game.
+SVar:DBDelTrig:DB$ DelayedTrigger | Mode$ Phase | Phase$ Upkeep | ValidPlayer$ You | Execute$ TrigLoseGame | TriggerDescription$ At the beginning of your next upkeep, pay {3}. If you don't, you lose the game.
+SVar:TrigLoseGame:DB$ LosesGame | UnlessCost$ 3 | UnlessPayer$ You | Defined$ You
+Oracle:{T}: Add one mana of any color.\nWhen Arti-Pact enters the battlefield, at the beginning of your next upkeep, pay {3}. If you don't, you lose the game.

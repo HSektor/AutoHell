@@ -1,0 +1,8 @@
+Name:Do it for a Scooby Snack
+ManaCost:R
+Types:Instant
+A:SP$ Effect | ValidTgts$ Creature | TgtPrompt$ Select target creature | RememberObjects$ Targeted | StaticAbilities$ MustAttack | Duration$ UntilEndOfTurn | SubAbility$ DBFood | SpellDescription$ Target creature attacks this turn if able. Create a Food and a Clue token.
+SVar:MustAttack:Mode$ MustAttack | ValidCreature$ Card.IsRemembered | Description$ Target creature attacks this turn if able.
+SVar:DBFood:DB$ Token | TokenScript$ c_a_food_sac | TokenOwner$ You | SubAbility$ DBClue
+SVar:DBClue:DB$ Token | TokenScript$ c_a_clue_sac | TokenOwner$ You
+Oracle:Target creature attacks this turn if able. Create a Food and a Clue token.

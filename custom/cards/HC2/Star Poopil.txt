@@ -1,0 +1,9 @@
+Name:Star Poopil
+ManaCost:B
+Types:Creature Human Wizard
+PT:3/2
+K:etbCounter:M1M1:1
+T:Mode$ ChangesZone | Origin$ Battlefield | Destination$ Graveyard | ValidCard$ Card.Self | Execute$ TrigPutCounter | TriggerDescription$ When CARDNAME dies, put its counters on target creature.
+SVar:TrigPutCounter:DB$ PutCounter | ValidTgts$ Creature | TgtPrompt$ Select target creature | CounterType$ EachFromSource | EachFromSource$ TriggeredCardLKICopy
+DeckHas:Ability$Counters
+Oracle:Star Poopil enters the battlefield with a -1/-1 counter on it.\nWhen Star Poopil dies, put its counters on target creature.

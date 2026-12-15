@@ -1,0 +1,9 @@
+Name:Army in a Can
+ManaCost:1 W
+Types:Artifact
+T:Mode$ ChangesZone | Origin$ Any | Destination$ Battlefield | ValidCard$ Card.Self | Static$ True | Execute$ TrigRations | TriggerDescription$ CARDNAME enters the battlefield with four ration counters on it.
+SVar:TrigRations:DB$ PutCounter | Defined$ Self | CounterType$ RATION | CounterNum$ 4
+A:AB$ Token | Cost$ T SubCounter<1/RATION> | TokenAmount$ 1 | TokenScript$ w_1_1_soldier | TokenOwner$ You | SubAbility$ DBCheckRations | SpellDescription$ Put a 1/1 white Soldier creature token onto the battlefield. If CARDNAME has no ration counters on it, sacrifice it.
+SVar:DBCheckRations:DB$ Sacrifice | Defined$ Self | ConditionCheckSVar$ Rations | ConditionSVarCompare$ EQ0
+SVar:Rations:Count$CardCounters.RATION
+Oracle:Army in a Can enters the battlefield with four ration counters.\n{T}, Remove a ration counter: Put a 1/1 white Soldier creature token into play. If Army in a Can has no ration counters on it, sacrifice it.

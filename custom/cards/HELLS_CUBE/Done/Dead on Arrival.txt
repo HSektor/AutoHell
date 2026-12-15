@@ -1,0 +1,5 @@
+Name:Dead on Arrival
+ManaCost:1 B
+Types:Instant
+A:SP$ Counter | TargetType$ Spell | ValidTgts$ Creature.nonZombie | TgtPrompt$ Select target non-Zombie creature spell | SpellDescription$ Counter target non-Zombie creature spell.
+Oracle:Counter target non-Zombie creature spell.

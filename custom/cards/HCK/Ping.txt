@@ -1,0 +1,5 @@
+Name:Ping
+ManaCost:U
+Types:Instant
+A:SP$ DealDamage | ValidTgts$ Any | NumDmg$ 1 | SpellDescription$ CARDNAME deals 1 damage to any target.
+Oracle:Ping does 1 damage to any target.

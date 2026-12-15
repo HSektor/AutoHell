@@ -1,0 +1,7 @@
+Name:Garth Jesk-Eye
+ManaCost:W U 1 R 1
+Types:Legendary Creature Human Wizard
+PT:5/5
+A:AB$ NameCard | Cost$ T | Defined$ You | ChooseFromList$ Disenchant,Braingeyser,Shivan Dragon,Black Lotus | ExcludeChosen$ True | SubAbility$ DBMakeCard | StackDescription$ SpellDescription | SpellDescription$ Choose a card name that hasn't been chosen from among Disenchant, Braingeyser, Shivan Dragon, and Black Lotus. Create a copy of the card with the chosen name in your hand.
+SVar:DBMakeCard:DB$ MakeCard | Name$ ChosenName | Zone$ Hand | StackDescription$ None
+Oracle:{T}: Choose a card name that hasn't been chosen from among Disenchant, Braingeyser, Shivan Dragon, and Black Lotus. Create a copy of the card with the chosen name in your hand.

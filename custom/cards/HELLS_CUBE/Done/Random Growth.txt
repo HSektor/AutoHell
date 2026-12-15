@@ -1,0 +1,9 @@
+Name:Random Growth
+ManaCost:1 G
+Types:Sorcery
+A:SP$ NameCard | AtRandom$ True | ValidCards$ Land | SubAbility$ DBMake | SpellDescription$ Create a token copy of a random land, then untap it.
+SVar:DBMake:DB$ MakeCard | Name$ ChosenName | Zone$ None | RememberMade$ True | SubAbility$ DBCopy
+SVar:DBCopy:DB$ CopyPermanent | Defined$ Remembered | RememberTokens$ True | SubAbility$ DBUntap
+SVar:DBUntap:DB$ Untap | Defined$ Remembered | SubAbility$ DBCleanup
+SVar:DBCleanup:DB$ Cleanup | ClearNamedCard$ True | ClearRemembered$ True
+Oracle:Create a token copy of a random land, untap it.

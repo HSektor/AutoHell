@@ -1,0 +1,13 @@
+Name:Bounty of Bounty of Bounty
+ManaCost:4 G G
+Types:Instant
+A:SP$ Pump | ValidTgts$ Creature | TgtPrompt$ Select target creature (1) | NumAtt$ +1 | NumDef$ +1 | SubAbility$ DBPump2 | SpellDescription$ Target creature gets +1/+1 until end of turn.
+SVar:DBPump2:DB$ Pump | ValidTgts$ Creature | TgtPrompt$ Select target creature (2) | NumAtt$ +1 | NumDef$ +1 | SubAbility$ DBPump3
+SVar:DBPump3:DB$ Pump | ValidTgts$ Creature | TgtPrompt$ Select target creature (3) | NumAtt$ +1 | NumDef$ +1 | SubAbility$ DBPump4
+SVar:DBPump4:DB$ Pump | ValidTgts$ Creature | TgtPrompt$ Select target creature (4) | NumAtt$ +1 | NumDef$ +1 | SubAbility$ DBPump5
+SVar:DBPump5:DB$ Pump | ValidTgts$ Creature | TgtPrompt$ Select target creature (5) | NumAtt$ +1 | NumDef$ +1 | SubAbility$ DBPump6
+SVar:DBPump6:DB$ Pump | ValidTgts$ Creature | TgtPrompt$ Select target creature (6) | NumAtt$ +1 | NumDef$ +1 | SubAbility$ DBPump7
+SVar:DBPump7:DB$ Pump | ValidTgts$ Creature | TgtPrompt$ Select target creature (7) | NumAtt$ +1 | NumDef$ +1 | SubAbility$ DBPump8
+SVar:DBPump8:DB$ Pump | ValidTgts$ Creature | TgtPrompt$ Select target creature (8) | NumAtt$ +1 | NumDef$ +1 | SubAbility$ DBPump9
+SVar:DBPump9:DB$ Pump | ValidTgts$ Creature | TgtPrompt$ Select target creature (9) | NumAtt$ +1 | NumDef$ +1
+Oracle:(There are nine lines of text.)\nTarget creature gets +1/+1 until end of turn.\nTarget creature gets +1/+1 until end of turn.\nTarget creature gets +1/+1 until end of turn.\nTarget creature gets +1/+1 until end of turn.\nTarget creature gets +1/+1 until end of turn.\nTarget creature gets +1/+1 until end of turn.\nTarget creature gets +1/+1 until end of turn.\nTarget creature gets +1/+1 until end of turn.\nTarget creature gets +1/+1 until end of turn.

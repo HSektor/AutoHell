@@ -1,0 +1,19 @@
+Name:Star Pupil (HC)
+ManaCost:2 W
+Types:Creature Eye
+PT:3/3
+K:Trample
+
+S:Mode$ CantAttack | ValidCard$ Creature.YouCtrl+!Eye | Description$ Non-Eye creatures you control can't attack.
+
+T:Mode$ Attacks | ValidCard$ Card.Self | TriggerZones$ Battlefield | Execute$ TrigAttack | TriggerDescription$ Whenever CARDNAME attacks, you may tap any number of untapped creatures you control. Put half that many +1/+1 counters on CARDNAME, rounded up.
+SVar:TrigAttack:DB$ Tap | CardChoices$ Creature.YouCtrl+untapped | AnyNumber$ True | ChoiceAmount$ Count$Valid Creature.YouCtrl+untapped | RememberTapped$ True | SubAbility$ TrigPutCounters
+SVar:TrigPutCounters:DB$ PutCounter | Defined$ Self | CounterType$ P1P1 | CounterNum$ Y | SubAbility$ TrigCleanup
+SVar:Y:Count$RememberedSize/HalfUp
+SVar:TrigCleanup:DB$ Cleanup | ClearRemembered$ True
+
+T:Mode$ ChangesZone | Origin$ Battlefield | Destination$ Graveyard | ValidCard$ Card.Self | TriggerZones$ Battlefield | RememberObjects$ TriggeredCardLKICopy | Execute$ TrigDeath | TriggerDescription$ When CARDNAME dies, you may put its counters on target creature.
+SVar:TrigDeath:DB$ PutCounter | ValidTgts$ Creature | CounterType$ P1P1 | CounterNum$ Z | Optional$ True
+SVar:Z:TriggerRemembered$CardCounters.P1P1
+
+Oracle:Trample\nNon-Eye creatures you control can't attack.\nWhenever Star Pupil attacks, you may tap any number of untapped creatures you control. Put half that many +1/+1 counters on Star Pupil, rounded up.\nWhen Star Pupil dies, you may put its counters on target creature.

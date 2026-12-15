@@ -1,0 +1,8 @@
+Name:Moth-er of Runes
+ManaCost:W
+Types:Creature Insect Cleric
+PT:1/1
+K:Flying
+A:AB$ Protection | Cost$ T | ValidTgts$ Insect.YouCtrl+Other | TgtPrompt$ Select another target Insect you control | Gains$ Choice | Choices$ AnyColor | SpellDescription$ Another target Insect you control gains protection from the color of your choice until end of turn.
+A:AB$ PutCounter | Cost$ T | ValidTgts$ Creature.YouCtrl | TgtPrompt$ Select target creature you control | CounterType$ INSECT | CounterNum$ 1 | SpellDescription$ Put an Insect counter on target creature you control.
+Oracle:Flying\n{T}: Another target Insect you control gains protection from the color of your choice until end of turn.\n{T}: Put an Insect counter on target creature you control.

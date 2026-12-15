@@ -1,0 +1,7 @@
+Name:Math Tutor
+ManaCost:X U
+Types:Sorcery
+A:SP$ Dig | DigNum$ Y | ChangeNum$ 1 | DestinationZone$ Hand | DestinationZone2$ Library | LibraryPosition$ -1 | RestRandomOrder$ True | SpellDescription$ Look at the top 2^X cards of your library. Put one of them into your hand and the rest on the bottom of your library in a random order.
+SVar:X:Count$xPaid
+SVar:Y:Number$2/Pow.X
+Oracle:Look at the top 2^X cards of your library. Put one of them into your hand and the rest on the bottom of your library in a random order.

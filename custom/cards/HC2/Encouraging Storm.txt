@@ -1,0 +1,8 @@
+Name:Encouraging Storm
+ManaCost:2 R
+Types:Creature Elemental
+PT:3/2
+K:First strike
+T:Mode$ SpellCast | ValidCard$ Card | ValidActivatingPlayer$ You | Execute$ TrigPump | TriggerZones$ Battlefield | TriggerDescription$ Whenever you cast a spell, target creature gets +1/+1 until end of turn.
+SVar:TrigPump:DB$ Pump | ValidTgts$ Creature | TgtPrompt$ Select target creature | NumAtt$ +1 | NumDef$ +1
+Oracle:First strike\nWhenever you cast a spell, target creature gets +1/+1 until end of turn.

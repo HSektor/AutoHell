@@ -1,0 +1,7 @@
+Name:Power Word Grill
+ManaCost:1 B
+Types:Instant
+A:SP$ Effect | ValidTgts$ Creature.nonArtifact | TgtPrompt$ Select target nonartifact creature | RememberObjects$ Targeted | StaticAbilities$ Foodize | Duration$ Permanent | SpellDescription$ Target nonartifact creature becomes a Food token.
+SVar:Foodize:Mode$ Continuous | Affected$ Card.IsRemembered | SetColor$ Colorless | AddType$ Artifact & Food | RemoveCardTypes$ True | RemoveSubTypes$ True | RemoveAllAbilities$ True | AddAbility$ FoodSac
+SVar:FoodSac:AB$ GainLife | Cost$ 2 T Sac<1/CARDNAME/this artifact> | Defined$ You | LifeAmount$ 3 | SpellDescription$ You gain 3 life.
+Oracle:Target nonartifact creature becomes a Food token.

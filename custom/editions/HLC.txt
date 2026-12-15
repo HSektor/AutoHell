@@ -1,7 +1,7 @@
 [metadata]
 Code=HLC
 Name=Hell's Cube
-Date=2026-01-05
+Date=2021-01-12
 Type=Custom
 Booster=10 Common, 3 Uncommon, 1 RareMythic, 1 BasicLand
 
@@ -134,7 +134,6 @@ Booster=10 Common, 3 Uncommon, 1 RareMythic, 1 BasicLand
 126 U Sneaky Lotus
 127 C Mouth Toast
 128 R Chromatic Mantern
-129 R Truck
 130 M Moxen Symbiote
 131 U Bargain Bin Lotus
 132 C Ashnod's Cauldron
@@ -150,6 +149,34 @@ Booster=10 Common, 3 Uncommon, 1 RareMythic, 1 BasicLand
 142 C White Ramp
 143 C Luxury Tax
 144 U White Phyrexian Arena
+145 U Flurry of Thoughts
+146 C Dead on Arrival
+147 R Scute Bob
+148 R Hell Scoob
+149 R Ultimate Ultimatum
+150 U Baked Cat
+151 C Lightning Bolt, but Worse
+152 U Gold Digger
+153 C Leyline of Bear
+154 C Random Growth
+155 U Blood Moom
+156 U Really Elder Gargarothe
+157 R Arti-Pact
+158 C Honda Life of Life's Web
+159 R Thousand-Bear Storm
+160 C Chernobyl
+161 M Mox Charger
+162 R Lightning Bolt with Extra Steps
+163 C Las Vegas
+164 R Truck
+165 C dRafter Demon's Used Car Lot
+166 R Looter Scooter
+167 C Bicycle
+168 M One-Fifth of Emrakul
+169 R Magus of the Consciption
+170 R Some is Dust
+171 C Conceptualize
+172 C Evolving Dryads
 230 L Plains
 231 L Plains
 232 L Plains
@@ -180,5 +207,7 @@ Booster=10 Common, 3 Uncommon, 1 RareMythic, 1 BasicLand
 11 w_1_1_dog
 12 gw_2_2_horse_vigilance
 13 c_a_clue_sac
+14 g_1_1_beast
+15 c_3_3_a_vehicle_spirit_crew_1
 
 [CreatureTypes]

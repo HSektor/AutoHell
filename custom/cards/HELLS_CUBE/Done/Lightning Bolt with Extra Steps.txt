@@ -1,0 +1,10 @@
+Name:Lightning Bolt with Extra Steps
+ManaCost:no cost
+Types:Instant
+Colors:red
+A:SP$ DealDamage | ValidTgts$ Any | NumDmg$ 3 | SubAbility$ DBPain | SpellDescription$ Lightning Bolt with Extra Steps deals 3 damage to any target.
+K:Suspend:1:R
+K:Spectacle:R
+K:Foretell:R
+K:Madness:R
+Oracle:Lightning Bolt with Extra Steps deals 3 damage to any target.\nSuspend 1—{R}\nSpectacle {R}\nForetell {R}\nMadness {R}

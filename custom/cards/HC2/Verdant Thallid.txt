@@ -1,0 +1,11 @@
+Name:Verdant Thallid
+ManaCost:5 G G
+Types:Creature Fungus
+PT:6/6
+T:Mode$ Phase | Phase$ Upkeep | ValidPlayer$ You | TriggerZones$ Battlefield | Execute$ TrigPutCounter | TriggerDescription$ At the beginning of your upkeep, put a spore counter on CARDNAME.
+SVar:TrigPutCounter:DB$ PutCounter | Defined$ Self | CounterType$ SPORE | CounterNum$ 1
+T:Mode$ CounterAddedOnce | ValidCard$ Permanent.YouCtrl | TriggerZones$ Battlefield | Execute$ TrigTokenAdded | TriggerDescription$ Whenever you put one or more counters on a permanent you control, create a 1/1 green Saproling creature token.
+SVar:TrigTokenAdded:DB$ Token | TokenScript$ g_1_1_saproling | TokenOwner$ You
+T:Mode$ CounterRemovedOnce | ValidCard$ Permanent.YouCtrl | TriggerZones$ Battlefield | Execute$ TrigTokenRemoved | TriggerDescription$ Whenever you remove one or more counters from a permanent you control, create a 1/1 green Saproling creature token.
+SVar:TrigTokenRemoved:DB$ Token | TokenScript$ g_1_1_saproling | TokenOwner$ You
+Oracle:At the beginning of your upkeep, put a spore counter on Verdant Thallid.\nWhenever you put one or more counters on a permanent or remove one or more counters from a permanent, create a 1/1 green Saproling creature token.

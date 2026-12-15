@@ -1,0 +1,7 @@
+Name:Thousand-Bear Storm
+ManaCost:4 G G
+Types:Enchantment
+T:Mode$ SpellCast | ValidCard$ Creature | ValidActivatingPlayer$ You | TriggerZones$ Battlefield | Execute$ TrigCopy | TriggerDescription$ Whenever you cast a creature spell, create a token that's a copy of that creature for each creature spell you've cast before it this turn, except it's a Bear in addition to its other types.
+SVar:TrigCopy:DB$ CopyPermanent | Defined$ TriggeredCardLKICopy | NumCopies$ X | AddTypes$ Bear
+SVar:X:Count$ThisTurnCast_Card.Creature+YouCtrl/Minus.1
+Oracle:Whenever you cast a creature spell, create a token that's a copy of that creature for each creature spell you've cast before it this turn, except it's a Bear in addition to its other types.

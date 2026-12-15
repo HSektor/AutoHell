@@ -1,0 +1,6 @@
+Name:Blood Moom
+ManaCost:2 R
+Types:Creature Human Cleric
+A:AB$ Animate | Cost$ T | ValidTgts$ Creature | TgtPrompt$ Select target creature | Types$ Land,Mountain | RemoveCardTypes$ True | RemoveCreatureTypes$ True | RemoveLandTypes$ True | Colors$ Colorless | OverwriteColors$ True | Duration$ EOT | SpellDescription$ Target creature becomes a colorless Mountain land until end of turn.
+PT:2/3
+Oracle:{T}: Target creature becomes a colorless Mountain land until end of turn.

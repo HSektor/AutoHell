@@ -1,0 +1,5 @@
+Name:Regular Lions
+ManaCost:W
+Types:Creature Cat
+PT:1/1
+Oracle:

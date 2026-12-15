@@ -1,0 +1,8 @@
+Name:Artifox
+ManaCost:3 W
+Types:Snow Creature Fox
+PT:1/1
+S:Mode$ Continuous | Affected$ Artifact.wasCastByYou | AffectedZone$ Stack | AddKeyword$ Affinity:Fox | Description$ Artifact spells you cast have affinity for foxes.
+T:Mode$ SpellCast | ValidCard$ Artifact | ValidActivatingPlayer$ You | TriggerZones$ Battlefield | ActivationLimit$ 1 | Execute$ TrigFox | TriggerDescription$ Whenever you cast an artifact spell, create a token copy of Arctic Foxes. This ability triggers only once each turn.
+SVar:TrigFox:DB$ MakeCard | Name$ Arctic Foxes | TokenCard$ True | Zone$ Battlefield
+Oracle:Artifact spells you cast have affinity for foxes.\nWhenever you cast an artifact spell, create a token copy of Arctic Foxes. This ability triggers only once each turn.

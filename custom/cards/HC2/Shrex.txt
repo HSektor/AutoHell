@@ -1,0 +1,6 @@
+Name:Shrex
+ManaCost:4 B B
+Types:Sorcery
+K:TypeCycling:Swamp:2
+A:SP$ Animate | TargetMin$ 6 | TargetMax$ 6 | ValidTgts$ Creature | TgtPrompt$ Select six target creatures | Types$ Land,Swamp | RemoveCardTypes$ True | RemoveCreatureTypes$ True | RemoveLandTypes$ True | Duration$ Permanent | SpellDescription$ Six target creatures become Swamps.
+Oracle:Swampcycling {2}\nSix target creatures become Swamps.

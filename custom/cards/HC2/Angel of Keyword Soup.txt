@@ -1,0 +1,15 @@
+Name:Angel of Keyword Soup
+ManaCost:4 W W
+Types:Creature Angel
+PT:3/4
+K:Flying
+K:First Strike
+K:Vigilance
+K:Lifelink
+T:Mode$ SpellCast | ValidCard$ Card.Self | ValidActivatingPlayer$ You | TriggerZones$ Stack | Execute$ TrigCharm | TriggerDescription$ When you cast CARDNAME, choose one.
+SVar:TrigCharm:DB$ Charm | Choices$ DBPopulate,DBProliferate,DBPinvestigate
+SVar:DBPopulate:DB$ CopyPermanent | Populate$ True | SpellDescription$ Populate.
+SVar:DBProliferate:DB$ Proliferate | SpellDescription$ Proliferate.
+SVar:DBPinvestigate:DB$ Investigate | SubAbility$ DBInvestigateAgain | SpellDescription$ Pinvestigate twice.
+SVar:DBInvestigateAgain:DB$ Investigate
+Oracle:Flying, first strike, vigilance, lifelink\nWhen you cast this spell, choose one —\n• Populate.\n• Proliferate\n• Pinvestigate twice. (Pinvestigate is investigate, but alliterative.)

@@ -1,0 +1,6 @@
+Name:Help! I'm Stuck on a Magic Card!
+ManaCost:2 G G
+Types:Sorcery Vivien
+A:SP$ DigUntil | Amount$ 3 | Valid$ Creature | ValidDescription$ creature | FoundDestination$ Hand | RevealedDestination$ Library | RevealedLibraryPosition$ -1 | RevealRandomOrder$ True | Shuffle$ True | SubAbility$ DBExileSelf | SpellDescription$ Reveal cards from the top of your library until you reveal three creature cards, put those cards into your hand, then shuffle the other cards into your library. Then exile this card.
+SVar:DBExileSelf:DB$ ChangeZone | Defined$ Self | Origin$ Stack | Destination$ Exile
+Oracle:Reveal cards from the top of your library until you reveal three creature cards, put those cards into your hand, then shuffle the other cards into your library. Then exile this card.

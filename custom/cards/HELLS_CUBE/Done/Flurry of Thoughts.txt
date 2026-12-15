@@ -1,0 +1,7 @@
+Name:Flurry of Thoughts
+ManaCost:U
+Types:Sorcery
+A:SP$ Draw | Defined$ You | NumCards$ 1 | ConditionDefined$ Self | ConditionPresent$ Card.wasCastFromYourHand | ConditionCompare$ EQ1 | SubAbility$ DBScry | SpellDescription$ If this spell was cast from your hand, draw a card. Scry 1.
+SVar:DBScry:DB$ Scry | ScryNum$ 1 | SpellDescription$ Scry 1.
+K:Storm
+Oracle:If this spell was cast from your hand, draw a card.\nScry 1.\nStorm (When you cast this spell, copy it for each spell cast before it this turn. You may choose new targets for the copies.)

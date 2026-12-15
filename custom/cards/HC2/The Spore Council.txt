@@ -1,0 +1,10 @@
+Name:The Spore Council
+ManaCost:3 G G
+Types:Legendary Creature Fungus
+PT:4/4
+T:Mode$ Phase | Phase$ Upkeep | ValidPlayer$ You | TriggerZones$ Battlefield | Execute$ TrigPutCounterAll | TriggerDescription$ At the beginning of your upkeep, put a spore counter on each nontoken, nonland permanent you control.
+SVar:TrigPutCounterAll:DB$ PutCounterAll | ValidCards$ Permanent.YouCtrl+!token+!Land | CounterType$ SPORE | CounterNum$ 1
+A:AB$ Token | Cost$ SubCounter<1/SPORE/Permanent.YouCtrl/permanents you control/Battlefield> SubCounter<1/SPORE/Permanent.YouCtrl/permanents you control/Battlefield> SubCounter<1/SPORE/Permanent.YouCtrl/permanents you control/Battlefield> | CostDesc$ Remove three spore counters from among permanents you control: | TokenScript$ g_1_1_saproling | TokenOwner$ You | CheckSVar$ SporeCounters | SVarCompare$ GE3 | SpellDescription$ Create a 1/1 green Saproling creature token.
+SVar:SporeCounters:Count$Valid Permanent.YouCtrl$CardCounters.SPORE
+K:Escape:3 G G SubCounter<5/SPORE/Permanent.YouCtrl/permanents you control/Battlefield>
+Oracle:At the beginning of your upkeep, put a spore counter on each nontoken, nonland permanent you control.\nRemove three spore counters from among permanents you control: Create a 1/1 green Saproling creature token.\nEscape—{3}{G}{G}, Remove five spore counters from among permanents you control.

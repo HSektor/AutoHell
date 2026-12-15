@@ -1,0 +1,9 @@
+Name:Ancestral Caller
+ManaCost:2 U U
+Types:Creature Human Wizard
+PT:4/3
+T:Mode$ ChangesZone | Origin$ Any | Destination$ Battlefield | ValidCard$ Card.Self | Execute$ TrigRecall | TriggerDescription$ When CARDNAME enters the battlefield, put an Ancestral Recall token card into your library third from the top.
+SVar:TrigRecall:DB$ MakeCard | Name$ Ancestral Recall | TokenCard$ True | Zone$ Library | LibraryPosition$ 2
+T:Mode$ ChangesZone | Origin$ Battlefield | Destination$ Graveyard | ValidCard$ Card.Self | Execute$ TrigMill | TriggerDescription$ When CARDNAME dies, mill three cards.
+SVar:TrigMill:DB$ Mill | NumCards$ 3
+Oracle:When Ancestral Caller enters the battlefield, put an Ancestral Recall token card into your library third from the top.\nWhen Ancestral Caller dies, mill three cards.

@@ -1,0 +1,10 @@
+Name:Inkfathom Finja
+ManaCost:3 UB UB
+Types:Creature Merfolk Ninja
+PT:3/4
+T:Mode$ ChangesZone | Origin$ Any | Destination$ Battlefield | ValidCard$ Card.Self | Execute$ TrigSigiled | ManaSpent$ U | TriggerDescription$ When CARDNAME enters the battlefield, create a copy of Sigiled Starfish if {U} was spent to cast it.
+SVar:TrigSigiled:DB$ MakeCard | Name$ Sigiled Starfish | TokenCard$ True | Zone$ Battlefield
+T:Mode$ ChangesZone | Origin$ Any | Destination$ Battlefield | ValidCard$ Card.Self | Execute$ TrigSinister | ManaSpent$ B | TriggerDescription$ When CARDNAME enters the battlefield, create a copy of Sinister Starfish if {B} was spent to cast it.
+SVar:TrigSinister:DB$ MakeCard | Name$ Sinister Starfish | TokenCard$ True | Zone$ Battlefield
+A:AB$ DealDamage | Cost$ T Sac<1/Starfish> | ValidTgts$ Any | NumDmg$ 3 | SpellDescription$ {T}, Sacrifice a Starfish: CARDNAME deals 3 damage to any target.
+Oracle:When Inkfathom Finja enters the battlefield, create a copy of Sigiled Starfish if {U} was spent to cast it and create a copy of Sinister Starfish if {B} was spent to cast it.\n{T}, Sacrifice a Starfish: Inkfathom Finja deals 3 damage to any target.

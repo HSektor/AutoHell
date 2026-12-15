@@ -1,0 +1,8 @@
+Name:Mox Charger
+ManaCost:0
+Types:Artifact Vehicle
+PT:2/2
+S:Mode$ Continuous | Affected$ Card.Self+Creature | AddAbility$ MoxMana
+SVar:MoxMana:AB$ Mana | Cost$ T | Produced$ Any | Amount$ 1 | SpellDescription$ Add one mana of any color.
+K:Crew:1
+Oracle:{T}: Add one mana of any color. Activate this ability only if Mox Charger is a creature.\nCrew 1 (Tap any number of creatures you control with total power 1 or more: This Vehicle becomes an artifact creature until end of turn.)

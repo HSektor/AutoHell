@@ -1,0 +1,7 @@
+Name:Spirit Vehicle Token
+ManaCost:no cost
+Types:Artifact Vehicle
+PT:3/3
+K:Crew:1
+S:Mode$ Continuous | Affected$ Card.Self+Creature | AddType$ Spirit | Description$ CARDNAME is a Spirit in addition to its other types as long as it's a creature.
+Oracle:Crew 1\nAs long as this is a creature, it's a Spirit in addition to its other types.

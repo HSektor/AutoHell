@@ -1,0 +1,11 @@
+Name:Honda Life of Life's Web
+ManaCost:4 G
+Types:Legendary Enchantment Artifact Vehicle Shrine
+PT:2/1
+K:Crew:3
+S:Mode$ Continuous | Affected$ Card.Self | AddPower$ X | AddToughness$ X | Description$ CARDNAME gets +X/+X, where X is the number of Vehicles you control.
+SVar:X:Count$Valid Vehicle.YouCtrl
+T:Mode$ Phase | Phase$ Upkeep | ValidPlayer$ You | TriggerZones$ Battlefield | Execute$ TrigToken | TriggerDescription$ At the beginning of your upkeep, for each Shrine you control, create a 3/3 colorless artifact Vehicle Spirit token with crew 1.
+SVar:TrigToken:DB$ Token | TokenAmount$ Y | TokenScript$ c_3_3_a_vehicle_spirit_crew_1 | TokenOwner$ You
+SVar:Y:Count$Valid Shrine.YouCtrl
+Oracle:Honda Life of Life's Web gets +X/+X, where X is the number of Vehicles you control.\nAt the beginning of your upkeep, for each Shrine you control, create a 3/3 colorless artifact Vehicle Spirit token with crew 1.\nCrew 3

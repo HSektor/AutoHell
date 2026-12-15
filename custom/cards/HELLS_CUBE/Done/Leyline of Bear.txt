@@ -1,0 +1,7 @@
+Name:Leyline of Bear
+ManaCost:1 G
+Types:Creature Bear
+PT:2/2
+K:MayEffectFromOpeningHand:FromHand
+SVar:FromHand:DB$ ChangeZone | Defined$ Self | Origin$ Hand | Destination$ Battlefield | SpellDescription$ If CARDNAME is in your opening hand, you may begin the game with it on the battlefield.
+Oracle:If Leyline of Bear is in your opening hand, you may start the game with it on the battlefield instead.

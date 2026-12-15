@@ -1,0 +1,6 @@
+Name:Dovin's Venmo
+ManaCost:2 WU
+Types:Enchantment
+T:Mode$ SpellCast | ValidCard$ Card.nonCreature | ValidActivatingPlayer$ Opponent | TriggerZones$ Battlefield | Execute$ TrigTreasure | TriggerDescription$ Whenever an opponent casts a noncreature spell, that player may pay {1}. If the player doesn't, you create a Treasure token.
+SVar:TrigTreasure:DB$ Token | TokenScript$ c_a_treasure_sac | TokenOwner$ You | UnlessCost$ 1 | UnlessPayer$ TriggeredActivator
+Oracle:Whenever an opponent casts a noncreature spell, that player may pay {1}. If the player doesn't, you create a Treasure token.

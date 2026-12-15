@@ -1,0 +1,10 @@
+Name:Spamurai
+ManaCost:3 R
+Types:Artifact Creature Food Samurai
+PT:2/2
+K:Bushido:1
+K:Bushido:1
+K:Bushido:1
+K:Bushido:1
+A:AB$ GainLife | Cost$ 2 T Sac<1/CARDNAME/this artifact> | Defined$ You | LifeAmount$ 3 | SpellDescription$ You gain 3 life.
+Oracle:Bushido 1, bushido 1, bushido 1, bushido 1\n{2}, {T}, Sacrifice Spamurai: You gain 3 life.

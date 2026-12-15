@@ -1,0 +1,6 @@
+Name:Pot of Greend
+ManaCost:2 W W
+Types:Sorcery
+K:Devoid
+A:SP$ Draw | NumCards$ 3 | SpellDescription$ Draw three cards.
+Oracle:Draw three cards.

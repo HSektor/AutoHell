@@ -1,0 +1,6 @@
+Name:Spooky Brainstorm
+ManaCost:B
+Types:Sorcery
+A:SP$ ChangeZone | Origin$ Graveyard | Destination$ Hand | ChangeType$ Card.YouOwn | ChangeNum$ 3 | Hidden$ True | Mandatory$ True | SubAbility$ DBDiscard | SpellDescription$ Put three cards from your graveyard into your hand.
+SVar:DBDiscard:DB$ Discard | Defined$ You | NumCards$ 2 | Mode$ TgtChoose
+Oracle:Put 3 cards from your graveyard to your hand, then discard 2 cards.

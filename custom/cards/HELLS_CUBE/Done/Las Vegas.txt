@@ -1,0 +1,11 @@
+Name:Las Vegas
+ManaCost:no cost
+Types:Land
+A:AB$ Mana | Cost$ T | Produced$ C | Amount$ 1 | SpellDescription$ Add {C}.
+A:AB$ RollDice | Cost$ T | Sides$ 6 | ResultSVar$ Result | SubAbility$ DBSix | SpellDescription$ Roll a d6. On a six, add two hybrid black-red mana. On a five or four, add {B}. On a three or two, add {R}. On a one, do nothing.
+SVar:DBSix:DB$ Mana | Produced$ Combo B R | Amount$ 2 | ConditionCheckSVar$ Result | ConditionSVarCompare$ EQ6 | SubAbility$ DBFive
+SVar:DBFive:DB$ Mana | Produced$ B | Amount$ 1 | ConditionCheckSVar$ Result | ConditionSVarCompare$ EQ5 | SubAbility$ DBFour
+SVar:DBFour:DB$ Mana | Produced$ B | Amount$ 1 | ConditionCheckSVar$ Result | ConditionSVarCompare$ EQ4 | SubAbility$ DBThree
+SVar:DBThree:DB$ Mana | Produced$ R | Amount$ 1 | ConditionCheckSVar$ Result | ConditionSVarCompare$ EQ3 | SubAbility$ DBTwo
+SVar:DBTwo:DB$ Mana | Produced$ R | Amount$ 1 | ConditionCheckSVar$ Result | ConditionSVarCompare$ EQ2
+Oracle:{T}: Add {C}.\n{T}: Roll a d6. On a six, add {B/R}{B/R}. On a five or four, add {B}. On a three or two, add {R}. (On a one, do nothing.)

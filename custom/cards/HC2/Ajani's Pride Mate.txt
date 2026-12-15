@@ -1,0 +1,7 @@
+Name:Ajani's Pride Mate
+ManaCost:1 W
+Types:Creature Cat Soldier
+PT:2/2
+T:Mode$ CounterAdded | ValidCard$ Permanent.YouCtrl | TriggerZones$ Battlefield | Execute$ TrigGainLife | OptionalDecider$ You | TriggerDescription$ Whenever you put a counter on a permanent, you may gain 1 life.
+SVar:TrigGainLife:DB$ GainLife | Defined$ You | LifeAmount$ 1
+Oracle:Whenever you put a counter on a permanent, you may gain 1 life.

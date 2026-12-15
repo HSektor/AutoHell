@@ -1,0 +1,9 @@
+Name:Counter Counter
+ManaCost:1 G
+Types:Creature Lhurgoyf
+PT:*/*+1
+K:etbCounter:blank:1
+S:Mode$ Continuous | CharacteristicDefining$ True | SetPower$ X | SetToughness$ Y | Description$ CARDNAME's power is equal to the number of types of counters on permanents and its toughness is equal to that number plus one.
+SVar:X:Count$DifferentCounterKinds_Permanent
+SVar:Y:SVar$X/Plus.1
+Oracle:Counter Counter enters the battlefield with a blank counter on it.\nCounter Counter's power is equal to the number of types of counters on permanents and its toughness is equal to that number plus one.

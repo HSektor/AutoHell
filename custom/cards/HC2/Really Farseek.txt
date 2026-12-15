@@ -1,0 +1,5 @@
+Name:Really Farseek
+ManaCost:2G G
+Types:Sorcery
+A:SP$ ChangeZone | Origin$ Library | Destination$ Battlefield | ChangeType$ Land.nonForest | ChangeNum$ 1 | ChangeTypeDesc$ non-Forest land | Tapped$ True | Mandatory$ True | SpellDescription$ Search your library for a non-Forest land and put it onto the battlefield tapped, then shuffle.
+Oracle:Search your library for a non-Forest land and put it onto the battlefield tapped, then shuffle.

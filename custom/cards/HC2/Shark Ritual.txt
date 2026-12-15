@@ -1,0 +1,9 @@
+Name:Shark Ritual
+ManaCost:1 U
+Types:Creature Shark
+PT:1/1
+K:Bloodthirst:2
+T:Mode$ ChangesZone | Origin$ Any | Destination$ Battlefield | ValidCard$ Card.Self | Execute$ TrigMana | TriggerDescription$ When CARDNAME enters the battlefield, add {U} equal to its power.
+SVar:TrigMana:DB$ Mana | Produced$ U | Amount$ X
+SVar:X:Count$CardPower
+Oracle:Bloodthirst 2 (If an opponent was dealt damage this turn, this creature enters with two +1/+1 counters on it.)\nWhen Shark Ritual enters the battlefield, add {U} equal to its power.

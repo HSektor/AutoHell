@@ -1,0 +1,8 @@
+Name:Magus of the Greaves
+ManaCost:U R
+Types:Creature Viashino Wizard
+PT:2/1
+K:Mutate:2
+K:Haste
+K:Shroud
+Oracle:Mutate {2}\nHaste\nShroud

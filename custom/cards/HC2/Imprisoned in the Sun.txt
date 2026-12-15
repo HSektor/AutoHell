@@ -1,0 +1,11 @@
+Name:Imprisoned in the Sun
+ManaCost:3 R
+Types:Enchantment Aura
+K:Enchant:Creature,Land,Planeswalker:creature, land, or planeswalker
+SVar:AttachAITgts:Card.cmcGE3
+SVar:AttachAILogic:Curse
+S:Mode$ Continuous | AffectedDefined$ Enchanted | SetColor$ Colorless | AddType$ Land | RemoveCardTypes$ True | RemoveAllAbilities$ True | AddAbility$ ABMana | Description$ Enchanted permanent is a colorless land with "{T}: Add {R}, this deals 1 damage to you." and loses all other card types and abilities.
+SVar:ABMana:AB$ Mana | Cost$ T | Produced$ R | SubAbility$ DBPain | SpellDescription$ Add {R}. CARDNAME deals 1 damage to you.
+SVar:DBPain:DB$ DealDamage | NumDmg$ 1 | Defined$ You
+SVar:NonStackingAttachEffect:True
+Oracle:Enchant creature, land, or planeswalker\nEnchanted permanent is a colorless land with "{T}: Add {R}, this deals 1 damage to you." And loses all other types and abilities.

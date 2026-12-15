@@ -1,0 +1,8 @@
+Name:Frog
+ManaCost:G
+Types:Creature Frog
+PT:1/2
+K:Reach
+A:AB$ Pump | Cost$ 2/U | Defined$ Self | NumAtt$ +1 | KW$ Flying | Duration$ UntilEndOfTurn | SubAbility$ DBUntap | SpellDescription$ CARDNAME gets +1/+0 and gains flying until end of turn. Untap it.
+SVar:DBUntap:DB$ Untap | Defined$ Self
+Oracle:Reach\n{2/U}: Frog gets +1/+0 and gains flying until end of turn. Untap it.

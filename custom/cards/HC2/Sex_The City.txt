@@ -1,0 +1,19 @@
+Name:Sex
+ManaCost:1 G
+Types:Instant
+K:Fuse
+A:SP$ PutCounter | ValidTgts$ Creature.YouCtrl | TgtPrompt$ Select target creature you control | CounterType$ P1P1 | CounterNum$ 1 | SubAbility$ DBProliferate | SpellDescription$ Put a +1/+1 counter on target creature you control. Proliferate.
+SVar:DBProliferate:DB$ Proliferate
+DeckHas:Ability$Proliferate|Counters
+AlternateMode:Split
+Oracle:Put a +1/+1 counter on target creature you control.\nProliferate.\nFuse (You may cast one or both halves of this card from your hand.)
+
+ALTERNATE
+
+Name:The City
+ManaCost:1 W
+Types:Instant
+A:SP$ Token | TokenScript$ w_1_1_human | TokenOwner$ You | SubAbility$ DBPopulate | SpellDescription$ Create a 1/1 white Human creature token. Populate.
+SVar:DBPopulate:DB$ CopyPermanent | Populate$ True
+DeckHas:Ability$Populate|Token & Type$Human
+Oracle:Create a 1/1 white Human creature token.\nPopulate. (Create a token that's a copy of a creature token you control.)

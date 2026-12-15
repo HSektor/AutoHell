@@ -1,0 +1,14 @@
+Name:Sneaky Scary Spectre
+ManaCost:U
+Types:Creature Spirit
+PT:1/1
+K:Fear
+K:Flying
+K:Intimidate
+K:Menace
+K:Shadow
+K:Skulk
+K:Haunt:TrigNoop
+SVar:TrigNoop:DB$ Nothing
+A:AB$ Tap | Cost$ ExiledMoveToGrave<1/Card.Self> | ValidTgts$ Creature.HauntedBy | TgtPrompt$ Select the creature CARDNAME haunts | ActivationZone$ Exile | SpellDescription$ Tap haunted creature.
+Oracle:Fear, flying, intimidate, menace, shadow, skulk\nHaunt (When this creature dies, exile it haunting target creature.)\nReturn Sneaky Scary Spectre to its owner's graveyard from exile: Tap haunted creature.

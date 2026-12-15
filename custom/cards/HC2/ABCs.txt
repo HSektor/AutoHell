@@ -1,0 +1,8 @@
+Name:ABCs
+ManaCost:2 R
+Types:Creature Elemental
+PT:2/2
+K:Afflict:1
+K:Bushido:1
+K:Cascade
+Oracle:Afflict 1 (Whenever this creature becomes blocked, defending player loses 1 life.)\nBushido 1 (Whenever this creature blocks or becomes blocked, it gets +1/+1 until end of turn.)\nCascade (When you cast this spell, exile cards from the top of your library until you exile a nonland card that costs less. You may cast it without paying its mana cost. Put the exiled cards on the bottom in a random order.)

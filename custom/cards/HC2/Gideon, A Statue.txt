@@ -1,0 +1,6 @@
+Name:Gideon, A Statue
+ManaCost:1 W
+Types:Legendary Artifact Planeswalker Gideon
+Loyalty:6
+S:Mode$ Continuous | Affected$ Creature.YouCtrl | AddPower$ 1 | AddToughness$ 1 | Description$ Creatures you control get +1/+1.
+Oracle:Creatures you control get +1/+1.

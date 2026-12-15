@@ -1,0 +1,6 @@
+Name:making 1 mana noncreature green cards is hard can't we just add prismatic vistas to fill the slots
+ManaCost:G
+Types:Instant
+K:Replicate:1 G
+A:SP$ MakeCard | Name$ Prismatic Vista | TokenCard$ True | Zone$ Hand | SpellDescription$ Create a hand token of Prismatic Vista.
+Oracle:Replicate {1}{G} (When you cast this spell, copy it for each time you paid its replicate cost. You may choose new targets for the copies.)\nCreate a hand token of Prismatic Vista.

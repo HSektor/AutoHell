@@ -1,0 +1,8 @@
+Name:Stab Goon
+ManaCost:2 B
+Types:Creature Goblin Assassin
+PT:2/2
+T:Mode$ Attacks | ValidCard$ Card.Self | Execute$ TrigStab | TriggerZones$ Battlefield | TriggerDescription$ When CARDNAME attacks, add a token copy of Stab Wound to your hand and you lose 1 life.
+SVar:TrigStab:DB$ MakeCard | Name$ Stab Wound | TokenCard$ True | Zone$ Hand | SubAbility$ DBLoseLife
+SVar:DBLoseLife:DB$ LoseLife | LifeAmount$ 1
+Oracle:When Stab Goon attacks, add a token copy of Stab Wound to your hand and you lose 1 life.

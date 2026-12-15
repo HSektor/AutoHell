@@ -1,0 +1,11 @@
+Name:Black Opts Team
+ManaCost:2 B B
+Types:Creature Human Soldier
+PT:4/4
+T:Mode$ DamageDone | ValidSource$ Card.Self | ValidTarget$ Creature | Execute$ TrigRememberDamage | TriggerZones$ Battlefield | TriggerDescription$ Whenever a creature dealt damage by CARDNAME this turn dies, scry 1 and draw a card.
+SVar:TrigRememberDamage:DB$ Effect | RememberObjects$ TriggeredTarget | StaticAbilities$ STTrackedDamage | Duration$ UntilEndOfTurn
+SVar:STTrackedDamage:Mode$ Continuous | Affected$ Card.IsRemembered | AddTrigger$ TrigDies
+SVar:TrigDies:Mode$ ChangesZone | Origin$ Battlefield | Destination$ Graveyard | ValidCard$ Card.Self | Execute$ TrigReward | TriggerZones$ Battlefield
+SVar:TrigReward:DB$ Scry | ScryNum$ 1 | SubAbility$ DBDraw
+SVar:DBDraw:DB$ Draw | NumCards$ 1
+Oracle:Whenever a creature dealt damage by Black Opts Team this turn dies, scry 1 and draw a card.

@@ -1,0 +1,9 @@
+Name:Deck Impersonator
+ManaCost:2 U U
+Types:Creature Shapeshifter Ooze
+PT:1/1
+T:Mode$ ChangesZone | Origin$ Any | Destination$ Battlefield | ValidCard$ Card.Self | Execute$ TrigPeek | TriggerDescription$ Play with the top card of your library revealed.
+SVar:TrigPeek:DB$ PeekAndReveal | RevealOptional$ False | RememberRevealed$ True | SubAbility$ DBCopy
+SVar:DBCopy:DB$ CopyPermanent | Defined$ Remembered | RememberTokens$ True | SubAbility$ DBCleanup
+SVar:DBCleanup:DB$ Cleanup | ClearRemembered$ True
+Oracle:Play with the top card of your library revealed.\nAs long as the top card of your library is a non-aura permanent card, Deck Impersonator is a copy of that card, except it has this ability and "Play with the top card of your library revealed."
