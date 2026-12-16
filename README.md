@@ -33,3 +33,13 @@ For now, create constructed decks and play with the AI! They can also appear on 
 
 ## Where can I scream at you?
 On the Issues forum here, also I'm on the Hellscube discord!
+
+## Set completion
+
+<!-- set-progress:start -->
+| Set | Implemented | Completion |
+| --- | ---: | ---: |
+| Hell's Cube (HLC) | 171 / 721 | 23.7% |
+| Hell's Cube 2 (HC2) | 81 / 732 | 11.1% |
+| Heckscube (HCK) | 6 / 219 | 2.7% |
+<!-- set-progress:end -->
