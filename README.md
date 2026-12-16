@@ -29,7 +29,7 @@ On other systems:
  TBA
 
 ## What do I do with all those goofy ahh cards?
-For now, create constructed decks and play with the AI! They can also appear on the Adventure mode! They were not tested on Multiplayer yet, but they should work there too.
+For now, create constructed decks and play with the AI! Try your best against the bots on Draft mode, they can kinda play the cards too! They can also appear on the Adventure mode! They were not tested on Multiplayer yet, but they should work there too.
 
 ## Where can I scream at you?
 On the Issues forum here, also I'm on the Hellscube discord!
